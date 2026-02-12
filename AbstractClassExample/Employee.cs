@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace AbstractClassExample
 {
-    //If you want to create any class as abstarct class,class before use abstract keyword.
+    //If you want to create any class as abstract class,class before use abstract keyword.
     //In normal class whatever you are perform all the things you can do in abstract class also.
     //here abstract class we just add abstract methods,abstract properties....create for future implementation
 
@@ -60,3 +60,15 @@ namespace AbstractClassExample
         }
     }
 }
+/*
+ * A class which contains one or more abstract function or non-abstract functions is known as abstract class.
+* To make any class as abstract use abstract keyword
+* It is compulsory to create new derived class from abstract class.
+* Abstract METHODS contains only method heading but not method body
+* Abstract METHOD Tells “what to do” In Future,if you want you can implement in child class.
+* It contain both abstract and non-abstract function/Method
+* We can’t declare static methods as abstract method but inside a abstract class we can declare static method (non abstract method)
+* Abstract class always acts like a base class.
+ *In one abstract class writing atleast one abstract method is optional.
+ *if you are not writing any one abstract method abstract class will not throw any error.
+ */
