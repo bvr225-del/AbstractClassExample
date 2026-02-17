@@ -13,7 +13,7 @@ namespace AbstractClassExample
         //{
         //    throw new NotImplementedException();
         //}
-        //To implement the abstarct method in the child class.you must use "override" keyword.
+        //To implement the abstract method in the child class.you must use "override" keyword.
 
         public override void DisplayManagerData()
         {
